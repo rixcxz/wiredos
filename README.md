@@ -1,6 +1,6 @@
 # WiredOS
 
-WiredOS is a browser-based desktop environment inspired by Serial Experiments Lain and tiling Linux desktops. It is built with React and Vite and focuses on a calm, dark interface with draggable windows, workspace separation, and a small set of system-style apps.
+WiredOS is a browser based desktop environment inspired by Serial Experiments Lain and tiling Linux desktops. It is built with React and Vite and focuses on a calm, dark interface with draggable windows, workspace separation, and a small set of system style apps.
 
 ## What it does
 
